@@ -75,3 +75,4 @@ The library ships drum samples and mixer presets only. MIDI grooves come from se
 Toontrack and Metal Machine EZX are trademarks of their respective owners. This page documents release notes and upgrade guidance for the Windows build and is not an official Toontrack publication. Sample content and plug-in behavior remain governed by the vendor's license terms.
 
 <!-- m:818e8700c0 -->
+
